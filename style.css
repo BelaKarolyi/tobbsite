@@ -1,0 +1,151 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+    max-width: 850px;
+    margin: 60px auto 30px auto; /* Felső margó a fix elem miatt */
+    background-color: #ffffff;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.page-header {
+    text-align: center; /* Vízszintes középre igazítás */
+    border-bottom: 2px solid #eaeaea;
+    padding-bottom: 20px;
+}
+
+.page-footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #eaeaea;
+}
+
+
+
+.profile-img {
+    display: block;          /* Kép blokkosítása, hogy működjön a margin auto */
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;          /* Kép vízszintes középre igazítása a blokkon belül */
+    border-radius: 4px;
+}
+
+.code-box {
+    display: block;          /* Blokkszintű konténer a kódnak */
+    background-color: #272822;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 15px 0;
+}
+
+.main-nav ul li {
+    display: inline-block;   /* Menüpontok egymás mellé rendezése, de méretezhetősége */
+    margin: 0 10px;
+}
+
+.main-nav a, .active-link {
+    display: inline-block;   /* Kattintható felület növelése belső margóval */
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #0056b3;
+    border: 1px solid #0056b3;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.main-nav a:hover {
+    background-color: #0056b3;
+    color: #ffffff;
+}
+
+.active-link {
+    background-color: #0056b3;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.highlight {
+    display: inline;         /* Szövegközi kiemelés  */
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 2px 5px;
+    font-weight: bold;
+}
+
+.grade-excellent, .grade-good {
+    display: inline;         /* Táblázat celláján belüli sorszintű formázás */
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 3px;
+}
+
+.grade-excellent { color: #155724; background-color: #d4edda; }
+.grade-good { color: #0c5460; background-color: #d1ecf1; }
+
+
+
+
+
+.top-badge {
+    position: fixed;         /* A böngészőablakhoz rögzíti a sávot */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #212529;
+    color: #ffffff;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 1000;           /* Biztosítja, hogy minden más elem felett görgődjön el */
+}
+
+.profile-section {
+    position: relative;      
+    padding: 30px;
+    margin-top: 20px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+}
+
+.status-tag {
+    position: absolute;     
+    top: 15px;
+    right: 15px;
+    background-color: #28a745;
+    color: #ffffff;
+    padding: 4px 10px;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+/* Táblázat alapú igazítások */
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.results-table th, .results-table td {
+    border: 1px solid #dee2e6;
+    padding: 12px;
+    text-align: left;        /* Szövegek balra igazítása a cellákban */
+}
+
+.results-table th {
+    background-color: #e9ecef;
+}
